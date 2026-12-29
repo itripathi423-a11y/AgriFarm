@@ -1,0 +1,6 @@
+Kenney - interface-sounds
+https://kenney.nl/assets/interface-sounds
+Licence: CC0 1.0 (see License.txt)
+Downloaded 2026-12-20 for AgriFarm2 Task 9.
+zip sha256: f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232
+Only the files used by the game were copied.

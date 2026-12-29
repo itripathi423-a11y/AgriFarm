@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ddbf40041c5b444e8689edb894bcd75, type: 3}
+  m_Name: ExtrasAssets
+  m_EditorClassIdentifier: Assembly-CSharp::ExtrasAssets
+  animals:
+  - {fileID: 919132149155446097, guid: e97482bec6b15a44a9f7c61d54ffb250, type: 3}
+  - {fileID: 919132149155446097, guid: a801444638dfb9a418fa72fb53ac7ee1, type: 3}
+  - {fileID: 919132149155446097, guid: e97482bec6b15a44a9f7c61d54ffb250, type: 3}
+  animalMats:
+  - {fileID: 2100000, guid: ccb44e7c029a23144ad9594655f8f21d, type: 2}
+  - {fileID: 0}
+  - {fileID: 2100000, guid: f345f510783c9734e8bb01f6f042d7c7, type: 2}
+  animalHeights:
+  - 1.5
+  - 0.9
+  - 1.55
+  villager: {fileID: 8961121499830395081, guid: 1fde0e21dae5bf343a4e69dad2fd267c, type: 3}
+  villagerTerai: {fileID: 6591667869610290341, guid: eaa86b612f690d840a7467c61c9404dc, type: 3}
+  villagerSkins:
+  - {fileID: 2800000, guid: 72b792c648bc8b543b6509dbeef30153, type: 3}
+  - {fileID: 2800000, guid: 3d919b848d049ec4fbf2b0df055e2a24, type: 3}
+  - {fileID: 2800000, guid: 5890fa2b1e6e9234095bf78e3005a538, type: 3}
+  fence: {fileID: 919132149155446097, guid: 94f1b675b4447a441ae417fb9f2a020b, type: 3}

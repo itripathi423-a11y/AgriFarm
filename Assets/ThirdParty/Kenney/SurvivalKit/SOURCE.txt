@@ -1,0 +1,1 @@
+Source: Kenney SurvivalKit (https://kenney.nl/assets/survival-kit). CC0 1.0. Downloaded 2026-12-20, zip sha256 c3586341b5932c87eb43d75d915434f47daed168b17ed36a03e8ca9977c7443e. Imported: FBX models (+ Textures/colormap.png). Not imported: GLB/OBJ copies, previews, isometric sprites.

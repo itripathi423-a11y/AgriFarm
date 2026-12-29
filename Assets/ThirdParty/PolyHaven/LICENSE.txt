@@ -1,0 +1,13 @@
+Source: Poly Haven (https://polyhaven.com)
+Licence: CC0 1.0 Universal (public domain). Commercial use allowed, no attribution required.
+Licence page checked 2026-12-20: https://polyhaven.com/license
+
+Downloaded 2026-12-20 via https://api.polyhaven.com (2K JPG, Diffuse + Normal GL), MD5-verified against the API:
+  leafy_grass        https://polyhaven.com/a/leafy_grass       -> Terai grass, Pahad grass
+  sparse_grass       https://polyhaven.com/a/sparse_grass      -> Terai paddy
+  withered_grass     https://polyhaven.com/a/withered_grass    -> Himal dry grass
+  dirt_floor         https://polyhaven.com/a/dirt_floor        -> dirt (all regions)
+  farm_soil          https://polyhaven.com/a/farm_soil         -> Pahad terrace
+  rocky_terrain_02   https://polyhaven.com/a/rocky_terrain_02  -> Pahad rock, Himal rock
+  snow_02            https://polyhaven.com/a/snow_02           -> Himal snow
+Terai mustard keeps its generated colour texture and borrows the leafy_grass normal map.

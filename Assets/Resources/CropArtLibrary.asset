@@ -1,0 +1,302 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2793f4c276aca5a4a9507140b598df7a, type: 3}
+  m_Name: CropArtLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::CropArtLibrary
+  crops:
+  - crop: Rice
+    stages:
+    - {fileID: 919132149155446097, guid: bbcde99bde581d3438949c0eea811cce, type: 3}
+    - {fileID: 919132149155446097, guid: bbcde99bde581d3438949c0eea811cce, type: 3}
+    - {fileID: 919132149155446097, guid: 4f73156af3ce907448fb5d62a3b37826, type: 3}
+    - {fileID: 919132149155446097, guid: 4f73156af3ce907448fb5d62a3b37826, type: 3}
+    scales:
+    - 0.53741664
+    - 1.492824
+    - 1.5889763
+    - 1.8693837
+    plants: 9
+    produce: {fileID: 0}
+    produceScale: 1
+    produceCount: 0
+    produceHeight: 0.5
+    ripeTint: {r: 0.88, g: 0.78, b: 0.35, a: 1}
+    ripeAmount: 0.75
+    paddy: 1
+  - crop: Wheat
+    stages:
+    - {fileID: 919132149155446097, guid: bbcde99bde581d3438949c0eea811cce, type: 3}
+    - {fileID: 919132149155446097, guid: bbcde99bde581d3438949c0eea811cce, type: 3}
+    - {fileID: 919132149155446097, guid: 4f73156af3ce907448fb5d62a3b37826, type: 3}
+    - {fileID: 919132149155446097, guid: 4f73156af3ce907448fb5d62a3b37826, type: 3}
+    scales:
+    - 0.53741664
+    - 1.6421064
+    - 1.6824453
+    - 2.056322
+    plants: 9
+    produce: {fileID: 0}
+    produceScale: 1
+    produceCount: 0
+    produceHeight: 0.5
+    ripeTint: {r: 0.93, g: 0.76, b: 0.3, a: 1}
+    ripeAmount: 0.85
+    paddy: 0
+  - crop: Barley
+    stages:
+    - {fileID: 919132149155446097, guid: bbcde99bde581d3438949c0eea811cce, type: 3}
+    - {fileID: 919132149155446097, guid: bbcde99bde581d3438949c0eea811cce, type: 3}
+    - {fileID: 919132149155446097, guid: 4f73156af3ce907448fb5d62a3b37826, type: 3}
+    - {fileID: 919132149155446097, guid: 4f73156af3ce907448fb5d62a3b37826, type: 3}
+    scales:
+    - 0.53741664
+    - 1.492824
+    - 1.495507
+    - 1.7759145
+    plants: 9
+    produce: {fileID: 0}
+    produceScale: 1
+    produceCount: 0
+    produceHeight: 0.5
+    ripeTint: {r: 0.86, g: 0.78, b: 0.5, a: 1}
+    ripeAmount: 0.8
+    paddy: 0
+  - crop: Millet
+    stages:
+    - {fileID: 919132149155446097, guid: bbcde99bde581d3438949c0eea811cce, type: 3}
+    - {fileID: 919132149155446097, guid: bbcde99bde581d3438949c0eea811cce, type: 3}
+    - {fileID: 919132149155446097, guid: 4f73156af3ce907448fb5d62a3b37826, type: 3}
+    - {fileID: 919132149155446097, guid: 4f73156af3ce907448fb5d62a3b37826, type: 3}
+    scales:
+    - 0.53741664
+    - 1.6421064
+    - 1.7759145
+    - 2.1497912
+    plants: 9
+    produce: {fileID: 0}
+    produceScale: 1
+    produceCount: 0
+    produceHeight: 0.5
+    ripeTint: {r: 0.62, g: 0.33, b: 0.16, a: 1}
+    ripeAmount: 0.7
+    paddy: 0
+  - crop: Maize
+    stages:
+    - {fileID: 919132149155446097, guid: 598807dbe9e9b104cb98c8d138e11a01, type: 3}
+    - {fileID: 919132149155446097, guid: ad5930eb396194747a4423a416de48c2, type: 3}
+    - {fileID: 919132149155446097, guid: dbaf6289c24c14c4fa43b1a2400f810c, type: 3}
+    - {fileID: 919132149155446097, guid: 7de2b5c57b5910c4fa7e3ce9c1bb057d, type: 3}
+    scales:
+    - 0.5
+    - 0.80000013
+    - 1.1200002
+    - 1.4000002
+    plants: 9
+    produce: {fileID: 0}
+    produceScale: 1
+    produceCount: 0
+    produceHeight: 0.5
+    ripeTint: {r: 1, g: 1, b: 1, a: 1}
+    ripeAmount: 0
+    paddy: 0
+  - crop: Sugarcane
+    stages:
+    - {fileID: 919132149155446097, guid: cde3f167b14ccd642b84cd1d961a4ea5, type: 3}
+    - {fileID: 919132149155446097, guid: cde3f167b14ccd642b84cd1d961a4ea5, type: 3}
+    - {fileID: 919132149155446097, guid: ccaa8f9d94a60c54bba204bc59c514db, type: 3}
+    - {fileID: 919132149155446097, guid: ccaa8f9d94a60c54bba204bc59c514db, type: 3}
+    scales:
+    - 0.5464482
+    - 1.8214937
+    - 2.0224721
+    - 2.4719105
+    plants: 9
+    produce: {fileID: 0}
+    produceScale: 1
+    produceCount: 0
+    produceHeight: 0.5
+    ripeTint: {r: 1, g: 1, b: 1, a: 1}
+    ripeAmount: 0
+    paddy: 0
+  - crop: Mustard
+    stages:
+    - {fileID: 919132149155446097, guid: 139317fde8e99f447be16f3cb2ba03b6, type: 3}
+    - {fileID: 919132149155446097, guid: 7e75bafddd3cd8144aba9a31b345d7d2, type: 3}
+    - {fileID: 919132149155446097, guid: 41007492f962da540b633222a2bd5101, type: 3}
+    - {fileID: 919132149155446097, guid: 493ff3024417e974982dc6035a9b6879, type: 3}
+    scales:
+    - 0.35122654
+    - 0.5907768
+    - 3.636364
+    - 6.792453
+    plants: 9
+    produce: {fileID: 0}
+    produceScale: 1
+    produceCount: 0
+    produceHeight: 0.5
+    ripeTint: {r: 1, g: 1, b: 1, a: 1}
+    ripeAmount: 0
+    paddy: 0
+  - crop: Buckwheat
+    stages:
+    - {fileID: 919132149155446097, guid: 139317fde8e99f447be16f3cb2ba03b6, type: 3}
+    - {fileID: 919132149155446097, guid: 7e75bafddd3cd8144aba9a31b345d7d2, type: 3}
+    - {fileID: 919132149155446097, guid: a32d271418df3f64f99cf51c39dd1e13, type: 3}
+    - {fileID: 919132149155446097, guid: 96eb420757d431f49a08603e2c8b13cf, type: 3}
+    scales:
+    - 0.35122654
+    - 0.5907768
+    - 2.886598
+    - 4.6575346
+    plants: 9
+    produce: {fileID: 0}
+    produceScale: 1
+    produceCount: 0
+    produceHeight: 0.5
+    ripeTint: {r: 0.95, g: 0.85, b: 0.88, a: 1}
+    ripeAmount: 0.6
+    paddy: 0
+  - crop: Lentil
+    stages:
+    - {fileID: 919132149155446097, guid: 139317fde8e99f447be16f3cb2ba03b6, type: 3}
+    - {fileID: 919132149155446097, guid: 7e75bafddd3cd8144aba9a31b345d7d2, type: 3}
+    - {fileID: 919132149155446097, guid: 869e37158d31a5147a2663c69e16d150, type: 3}
+    - {fileID: 919132149155446097, guid: 869e37158d31a5147a2663c69e16d150, type: 3}
+    scales:
+    - 0.2809812
+    - 0.4430826
+    - 2.0261226
+    - 2.1708455
+    plants: 9
+    produce: {fileID: 0}
+    produceScale: 1
+    produceCount: 0
+    produceHeight: 0.5
+    ripeTint: {r: 0.7, g: 0.6, b: 0.3, a: 1}
+    ripeAmount: 0.45
+    paddy: 0
+  - crop: Soybean
+    stages:
+    - {fileID: 919132149155446097, guid: 139317fde8e99f447be16f3cb2ba03b6, type: 3}
+    - {fileID: 919132149155446097, guid: 7e75bafddd3cd8144aba9a31b345d7d2, type: 3}
+    - {fileID: 919132149155446097, guid: 869e37158d31a5147a2663c69e16d150, type: 3}
+    - {fileID: 919132149155446097, guid: 869e37158d31a5147a2663c69e16d150, type: 3}
+    scales:
+    - 0.2809812
+    - 0.4726214
+    - 2.4120507
+    - 2.6532557
+    plants: 9
+    produce: {fileID: 0}
+    produceScale: 1
+    produceCount: 0
+    produceHeight: 0.5
+    ripeTint: {r: 0.78, g: 0.75, b: 0.35, a: 1}
+    ripeAmount: 0.55
+    paddy: 0
+  - crop: Tomato
+    stages:
+    - {fileID: 919132149155446097, guid: 139317fde8e99f447be16f3cb2ba03b6, type: 3}
+    - {fileID: 919132149155446097, guid: 7e75bafddd3cd8144aba9a31b345d7d2, type: 3}
+    - {fileID: 919132149155446097, guid: 869e37158d31a5147a2663c69e16d150, type: 3}
+    - {fileID: 919132149155446097, guid: 869e37158d31a5147a2663c69e16d150, type: 3}
+    scales:
+    - 0.2809812
+    - 0.5169297
+    - 2.6532557
+    - 2.894461
+    plants: 9
+    produce: {fileID: 919132149155446097, guid: 4ae8ed3fe99b59344b3d05fa19bd88d9, type: 3}
+    produceScale: 0.76609385
+    produceCount: 3
+    produceHeight: 0.4
+    ripeTint: {r: 1, g: 1, b: 1, a: 1}
+    ripeAmount: 0
+    paddy: 0
+  - crop: Potato
+    stages:
+    - {fileID: 919132149155446097, guid: 139317fde8e99f447be16f3cb2ba03b6, type: 3}
+    - {fileID: 919132149155446097, guid: 7e75bafddd3cd8144aba9a31b345d7d2, type: 3}
+    - {fileID: 919132149155446097, guid: 869e37158d31a5147a2663c69e16d150, type: 3}
+    - {fileID: 919132149155446097, guid: 0348e626779ec344aa9175c9282e5661, type: 3}
+    scales:
+    - 0.2809812
+    - 0.4430826
+    - 2.1708455
+    - 0.5297661
+    plants: 9
+    produce: {fileID: 0}
+    produceScale: 1
+    produceCount: 0
+    produceHeight: 0.5
+    ripeTint: {r: 0.62, g: 0.5, b: 0.3, a: 1}
+    ripeAmount: 0.5
+    paddy: 0
+  - crop: Ginger
+    stages:
+    - {fileID: 919132149155446097, guid: 139317fde8e99f447be16f3cb2ba03b6, type: 3}
+    - {fileID: 919132149155446097, guid: 7e75bafddd3cd8144aba9a31b345d7d2, type: 3}
+    - {fileID: 919132149155446097, guid: c50413c3a8cb88a459fb08544e06dbb9, type: 3}
+    - {fileID: 919132149155446097, guid: c50413c3a8cb88a459fb08544e06dbb9, type: 3}
+    scales:
+    - 0.2809812
+    - 0.5169297
+    - 2.4621065
+    - 2.9897008
+    plants: 9
+    produce: {fileID: 0}
+    produceScale: 1
+    produceCount: 0
+    produceHeight: 0.5
+    ripeTint: {r: 0.7, g: 0.65, b: 0.3, a: 1}
+    ripeAmount: 0.3
+    paddy: 0
+  - crop: Cauliflower
+    stages:
+    - {fileID: 919132149155446097, guid: 139317fde8e99f447be16f3cb2ba03b6, type: 3}
+    - {fileID: 919132149155446097, guid: 7e75bafddd3cd8144aba9a31b345d7d2, type: 3}
+    - {fileID: 919132149155446097, guid: 7e75bafddd3cd8144aba9a31b345d7d2, type: 3}
+    - {fileID: 919132149155446097, guid: 7e75bafddd3cd8144aba9a31b345d7d2, type: 3}
+    scales:
+    - 0.2809812
+    - 0.4430826
+    - 0.6203156
+    - 0.66462386
+    plants: 9
+    produce: {fileID: 919132149155446097, guid: ea074996ab61ac541b54f549cbca6dad, type: 3}
+    produceScale: 0.79283786
+    produceCount: 1
+    produceHeight: 0.18
+    ripeTint: {r: 1, g: 1, b: 1, a: 1}
+    ripeAmount: 0
+    paddy: 0
+  - crop: Apple
+    stages:
+    - {fileID: 919132149155446097, guid: 869e37158d31a5147a2663c69e16d150, type: 3}
+    - {fileID: 919132149155446097, guid: b3b58807d03880f46aa62bfde53095dd, type: 3}
+    - {fileID: 919132149155446097, guid: d7261fcd702b8664f852c4e6b5e71ba4, type: 3}
+    - {fileID: 919132149155446097, guid: d7261fcd702b8664f852c4e6b5e71ba4, type: 3}
+    scales:
+    - 1.6884354
+    - 3.2727387
+    - 1.3513064
+    - 1.5314808
+    plants: 4
+    produce: {fileID: 919132149155446097, guid: 540d34907cc848449ba69a37a356e51c, type: 3}
+    produceScale: 0.7132139
+    produceCount: 5
+    produceHeight: 1.1
+    ripeTint: {r: 1, g: 1, b: 1, a: 1}
+    ripeAmount: 0
+    paddy: 0
+  paddyWater: {fileID: 2100000, guid: dbae819532f885047af1967ebf1a3999, type: 2}
+  furrow: {fileID: 2100000, guid: 481dde95edb373e489fca349f181f31f, type: 2}

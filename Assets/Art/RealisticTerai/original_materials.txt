@@ -1,0 +1,39 @@
+Assets/ALP_Assets/country house01/Materials/BakeMat.mat | Autodesk Interactive
+Assets/ALP_Assets/country house01/Materials/Ceiling01.mat | Autodesk Interactive
+Assets/ALP_Assets/country house01/Materials/Glass.mat | Autodesk Interactive
+Assets/ALP_Assets/country house01/Materials/New Material.mat | Standard
+Assets/ALP_Assets/country house01/Materials/OldHouseMapIndoorWall01.mat | Autodesk Interactive
+Assets/ALP_Assets/country house01/Materials/OldHouseMapWood01.mat | Autodesk Interactive
+Assets/ALP_Assets/country house01/Materials/OldHouseMapWood02.mat | Autodesk Interactive
+Assets/ALP_Assets/country house01/Materials/OldHouseMapWoodGreen.mat | Autodesk Interactive
+Assets/ALP_Assets/country house01/Materials/WindowMap01.mat | Autodesk Interactive
+Assets/ALP_Assets/country house01/Models/Materials/DoorsMap01.mat | Autodesk Interactive
+Assets/ALP_Assets/country house01/Models/Materials/Metal01.mat | Autodesk Interactive
+Assets/ALP_Assets/country house01/Models/Materials/WoodPlank01.mat | Autodesk Interactive
+Assets/Blink/Art/Characters/Stylized/Humans/Armors_Humans/Materials_ArmorsHumans/StarterArmor_1.mat | Standard
+Assets/Blink/Art/Characters/Stylized/Humans/Armors_Humans/Materials_ArmorsHumans/StarterArmor_2.mat | Standard
+Assets/Blink/Art/Characters/Stylized/Humans/Armors_Humans/Materials_ArmorsHumans/StarterArmor_3.mat | Standard
+Assets/Blink/Art/Characters/Stylized/Humans/Materials_Humans/Accessories.mat | Standard
+Assets/Blink/Art/Characters/Stylized/Humans/Materials_Humans/Beard1.mat | Standard
+Assets/Blink/Art/Characters/Stylized/Humans/Materials_Humans/Beard3.mat | Standard
+Assets/Blink/Art/Characters/Stylized/Humans/Materials_Humans/Body.mat | Standard
+Assets/Blink/Art/Characters/Stylized/Humans/Materials_Humans/Eyebrows.mat | Standard
+Assets/Blink/Art/Characters/Stylized/Humans/Materials_Humans/Eyes.mat | Standard
+Assets/Blink/Art/Characters/Stylized/Humans/Materials_Humans/EyesOuter.mat | Standard
+Assets/Blink/Art/Characters/Stylized/Humans/Materials_Humans/Face1.mat | Standard
+Assets/Blink/Art/Characters/Stylized/Humans/Materials_Humans/Hair1.mat | Standard
+Assets/Blink/Art/Characters/Stylized/Humans/Materials_Humans/Hair2.mat | Standard
+Assets/Build01/TiledMaterials&Textures/Material/Tiled/BRICK30_PBR_Final.mat | Standard
+Assets/Build01/TiledMaterials&Textures/Material/Tiled/BRICK_plesen_PBR_Final.mat | Standard
+Assets/Build01/TiledMaterials&Textures/Material/Tiled/Concrete_PBR.mat | Standard
+Assets/Build01/TiledMaterials&Textures/Material/Tiled/Kafel02_PBR_Final.mat | Standard
+Assets/Build01/TiledMaterials&Textures/Material/Tiled/Metall01_01_PBR.mat | Standard
+Assets/Build01/TiledMaterials&Textures/Material/Tiled/Metall02_01_PBR 1.mat | Standard
+Assets/Build01/TiledMaterials&Textures/Material/Tiled/Parket_PBR_Final.mat | Standard
+Assets/Build01/TiledMaterials&Textures/Material/Tiled/Plitka03_PBR_Final.mat | Standard
+Assets/Build01/TiledMaterials&Textures/Material/Tiled/Plitka05_PBR_Final 1.mat | Standard
+Assets/Build01/TiledMaterials&Textures/Material/Tiled/Plitka06_PBR_Final.mat | Standard
+Assets/Build01/TiledMaterials&Textures/Material/Tiled/Wall01_PBR_Final 2.mat | Standard
+Assets/Build01/TiledMaterials&Textures/Material/Tiled/Wall03_PBR_Final.mat | Standard
+Assets/Build01/TiledMaterials&Textures/Material/Tiled/Wood03.mat | Standard
+Assets/Build01/TiledMaterials&Textures/Material/Tiled/Wood_planks01.mat | Standard

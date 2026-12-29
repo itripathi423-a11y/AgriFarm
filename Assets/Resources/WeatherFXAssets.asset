@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3563afe6eac2c0543ba89552b1c382a5, type: 3}
+  m_Name: WeatherFXAssets
+  m_EditorClassIdentifier: Assembly-CSharp::WeatherFXAssets
+  rain: {fileID: 2100000, guid: 700caa9f172f2b94192dc3d61ebf6f15, type: 2}
+  dot: {fileID: 2100000, guid: 9e27d0a1262cdcc4ea5f38a8d3e3c075, type: 2}
+  clouds: {fileID: 2100000, guid: 1d5c487272493884bbf8e7d70cc2e1ce, type: 2}
+  puddle: {fileID: 2100000, guid: bd295b63c5177ff46bd76aeb872e45b2, type: 2}
+  floodWater: {fileID: 2100000, guid: 0a4208396dd90224cbb17a830906ce38, type: 2}
+  frost: {fileID: 2100000, guid: ab142bfb3a14bc54594d9511afa25250, type: 2}
+  debris:
+  - {fileID: 919132149155446097, guid: 09a5503050353ed4394342711cda27d2, type: 3}
+  - {fileID: 919132149155446097, guid: 7461d40152f2fed4ca19f67cf97b4624, type: 3}
+  - {fileID: 919132149155446097, guid: b9faf95b3d2dfb9428acc5c63e77a459, type: 3}
+  - {fileID: 919132149155446097, guid: 92ef32815a0f4ba4189e776475abc3b7, type: 3}
+  water: {fileID: 2100000, guid: f5d22929c6d4b66448c6ee2211df0d3b, type: 2}

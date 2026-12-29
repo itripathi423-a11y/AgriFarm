@@ -1,0 +1,1 @@
+Source: Kenney FoodKit (https://kenney.nl/assets/food-kit). CC0 1.0. Downloaded 2026-12-20, zip sha256 cdad90853682499b94c9fda2f87678b24bfd8f3264e0ed323f6b6a27fd7c6f6f. Imported: FBX models (+ Textures/colormap.png). Not imported: GLB/OBJ copies, previews, isometric sprites.

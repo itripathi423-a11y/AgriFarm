@@ -1,0 +1,1 @@
+Source: Kenney NatureKit (https://kenney.nl/assets/nature-kit). CC0 1.0. Downloaded 2026-12-20, zip sha256 fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d. Imported: FBX models (+ Textures/colormap.png). Not imported: GLB/OBJ copies, previews, isometric sprites.

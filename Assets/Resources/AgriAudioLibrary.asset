@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d210d0f7d06583640821baa5d9d740f6, type: 3}
+  m_Name: AgriAudioLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::AgriAudioLibrary
+  mixer: {fileID: 24100000, guid: 81e9f708d5d1c4447815fb9d2275cfe1, type: 2}
+  uiGroup: {fileID: -5819628025458691517, guid: 81e9f708d5d1c4447815fb9d2275cfe1, type: 2}
+  sfxGroup: {fileID: -6872868992501044069, guid: 81e9f708d5d1c4447815fb9d2275cfe1, type: 2}
+  ambienceGroup: {fileID: -801930776189525269, guid: 81e9f708d5d1c4447815fb9d2275cfe1, type: 2}
+  stepGrass:
+  - {fileID: 8300000, guid: f88610f342c245f469baaccdeb00e747, type: 3}
+  - {fileID: 8300000, guid: 56f1d5a278e2c824681ceb373c207861, type: 3}
+  - {fileID: 8300000, guid: 822ad31df8dc9c24fa9d7ebc76d0cf32, type: 3}
+  - {fileID: 8300000, guid: 265cbd6470c5a2c4b8304a2913978419, type: 3}
+  - {fileID: 8300000, guid: 41c0647424512bb4c9e916f0cf9de14e, type: 3}
+  stepSnow:
+  - {fileID: 8300000, guid: 0637d9f07007ee848aeef67b2af266fc, type: 3}
+  - {fileID: 8300000, guid: a728ea5cfe71f7b4fac82c2e69c90528, type: 3}
+  - {fileID: 8300000, guid: 52ca3962833299a42970df70c4c4143a, type: 3}
+  - {fileID: 8300000, guid: 31550e2a5477e12428bf1d622676830e, type: 3}
+  - {fileID: 8300000, guid: 3cf03ad02c4eb4a45b1d4411bfe2a1c7, type: 3}
+  stepStone:
+  - {fileID: 8300000, guid: b079007dd65b12d4da2b649ecf6e0cf5, type: 3}
+  - {fileID: 8300000, guid: 565c2ef0bbf7aee4d8d5f1911060df85, type: 3}
+  - {fileID: 8300000, guid: 1c1a5467b35bf22408f736e236b6571a, type: 3}
+  - {fileID: 8300000, guid: 1a6ad0bddd0245c468d90ae361bca208, type: 3}
+  - {fileID: 8300000, guid: 70c38040d8a851f42b23f24fc47bd7ed, type: 3}
+  coins:
+  - {fileID: 8300000, guid: 46ed32840a7b71046b97232842361fc6, type: 3}
+  - {fileID: 8300000, guid: 9e7d1612dfc9a7d4fab04f699cf62ad0, type: 3}
+  buy:
+  - {fileID: 8300000, guid: 5644748ae7a20be45829875166645bc7, type: 3}
+  - {fileID: 8300000, guid: e89192586e27b9241b6c55cbba239c3e, type: 3}
+  plant:
+  - {fileID: 8300000, guid: 13878ea898a582b4bbb8806bf86c9197, type: 3}
+  - {fileID: 8300000, guid: f4d8c31bd781c8e47adbd92d466f5b85, type: 3}
+  dig:
+  - {fileID: 8300000, guid: cb2ed7edb1a1f5d41810a229f35e11d2, type: 3}
+  - {fileID: 8300000, guid: a60bcaa1158b6344d8f71ed379f46b03, type: 3}
+  - {fileID: 8300000, guid: 921b3b3b586f7474e8f2c7353e2001c0, type: 3}
+  - {fileID: 8300000, guid: 606d56796a4b5964f803368a22195201, type: 3}
+  - {fileID: 8300000, guid: 03328ed317584d944a951d18c6af6c8c, type: 3}
+  landslide:
+  - {fileID: 8300000, guid: ec5d00b48b4fe1a4f8cbb851d326f63d, type: 3}
+  - {fileID: 8300000, guid: d0dc6793e76af0945bc70ec34fa47339, type: 3}
+  - {fileID: 8300000, guid: d420176e99eaab0488977c3a7661db41, type: 3}
+  - {fileID: 8300000, guid: 680f2de5f3122654bbf22e745ca0d1ad, type: 3}
+  - {fileID: 8300000, guid: dad131d0ac970f8478e4118bbd810588, type: 3}
+  click:
+  - {fileID: 8300000, guid: 5f594fcb811b94148a45e973683b8ffc, type: 3}
+  - {fileID: 8300000, guid: 6bc8bcbc1e7ded34dbd6fab055bc7800, type: 3}
+  - {fileID: 8300000, guid: 2ae038ad851f1a64386e93d4f1837dc3, type: 3}
+  confirm:
+  - {fileID: 8300000, guid: a672febf5e20263488ef029757b6dacf, type: 3}
+  - {fileID: 8300000, guid: 36d757a2d80c6804e9918ddc5ca7ea34, type: 3}
+  error:
+  - {fileID: 8300000, guid: 2a82cf4b28e26cb49a13e4720ef786d5, type: 3}
+  - {fileID: 8300000, guid: 93cd840e77c82c94ca38137b9f113f4d, type: 3}
+  open: {fileID: 8300000, guid: 7d9d6c958a93bfe499889b5de0f4810f, type: 3}
+  close: {fileID: 8300000, guid: 9b1e076ecf44a564b8ee1725a0ae4710, type: 3}

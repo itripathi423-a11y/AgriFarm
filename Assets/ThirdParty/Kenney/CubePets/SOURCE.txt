@@ -1,0 +1,1 @@
+Source: Kenney CubePets (https://kenney.nl/assets/cube-pets). CC0 1.0. Downloaded 2026-12-20, zip sha256 b3bdc99a2ec92c687b875718c5d01e9231d2711ed0e2845f295b474bb42a1283. Imported: FBX models (+ Textures/colormap.png). Not imported: GLB/OBJ copies, previews, isometric sprites.

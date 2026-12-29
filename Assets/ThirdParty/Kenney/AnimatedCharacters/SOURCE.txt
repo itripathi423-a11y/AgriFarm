@@ -1,0 +1,4 @@
+Source: Kenney "Animated Characters Protagonists" v1.2, https://kenney.nl/assets/animated-characters-1
+Licence: CC0 1.0 (see License.txt). Downloaded 2026-12-20, zip sha256 d9c585786aee0bb428554849c0d8b9e562b7f9bfe318411633bd07d43b8daf9f (2,237,783 bytes).
+Imported: FBX models, FBX animations, PNG skins. Not imported: GLB copies, SVG skin sources, preview images, .url shortcuts.
+Used by: AgriFarm farmer (Task 3).
